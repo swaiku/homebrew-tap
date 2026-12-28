@@ -1,6 +1,6 @@
 cask "poplaxy" do
-  version "0.4.1"
-  sha256 "fdcd51810533b32ae03ab172eccefd00d0080837234c2bf6a65641e444bd5773"
+  version "0.5.0"
+  sha256 "270b14de2aeb5d56cc777c0cb3bc5df13a9c72195fef453f1a449c077e2066ed"
 
   url "https://github.com/swaiku/poplaxy/releases/download/v#{version}/Poplaxy-x86_64.AppImage"
   name "Poplaxy"
